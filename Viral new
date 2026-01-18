@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VIRAL NEW</title>
+    <style>
+        /* Reset & dasar */
+        * { margin:0; padding:0; box-sizing:border-box; font-family:'Poppins', sans-serif; }
+        body { background:#f4f4f4; color:#333; scroll-behavior:smooth; }
+
+        /* Header */
+        header {
+            display:flex; justify-content:space-between; align-items:center;
+            padding:20px 50px; background:#111; color:white; position:sticky; top:0; z-index:1000;
+            box-shadow:0 4px 10px rgba(0,0,0,0.3);
+        }
+        header .logo { font-size:28px; font-weight:bold; color:#ffd700; }
+        nav ul { display:flex; gap:25px; list-style:none; }
+        nav ul li a { color:white; text-decoration:none; font-weight:500; transition:0.3s; }
+        nav ul li a:hover { color:#ffd700; }
+
+        /* Hero Section */
+        .hero {
+            background:#ffd700;
+            color:#111;
+            text-align:center;
+            padding:100px 20px;
+        }
+        .hero h1 { font-size:56px; margin-bottom:20px; }
+        .hero p { font-size:20px; margin-bottom:30px; }
+
+        /* Sections umum */
+        section { padding:60px 20px; text-align:center; }
+        h2 { margin-bottom:40px; font-size:32px; }
+
+        /* Articles */
+        .articles { display:flex; flex-wrap:wrap; justify-content:center; gap:25px; }
+        article { background:white; padding:20px; width:320px; border-radius:12px; box-shadow:0 8px 20px rgba(0,0,0,0.15); transition:0.3s; }
+        article:hover { transform:translateY(-10px); box-shadow:0 12px 30px rgba(0,0,0,0.2); }
+        article img { width:100%; border-radius:10px; margin-bottom:15px; }
+        article h3, article h4 { margin-bottom:10px; color:#111; }
+        article p { font-size:14px; margin-bottom:10px; }
+        article a { color:#4a90e2; text-decoration:none; font-weight:bold; }
+        article a:hover { text-decoration:underline; }
+
+        /* Categories */
+        .category-list { display:flex; justify-content:center; flex-wrap:wrap; gap:20px; }
+        .category { background:#4a90e2; color:white; padding:15px 25px; border-radius:8px; font-weight:bold; cursor:pointer; transition:0.3s; }
+        .category:hover { background:#357ab8; }
+
+        /* Contact Form */
+        form { max-width:400px; margin:0 auto; }
+        form input, form textarea, form button { display:block; width:100%; margin:10px 0; padding:12px; border-radius:8px; border:1px solid #ccc; }
+        form button { background:#4a90e2; color:white; border:none; font-weight:bold; cursor:pointer; transition:0.3s; }
+        form button:hover { background:#357ab8; }
+
+        /* Footer */
+        footer { text-align:center; padding:25px; background:#222; color:white; }
+
+        /* Responsive */
+        @media(max-width:768px){ .articles { flex-direction:column; align-items:center; } }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo">VIRAL NEW</div>
+        <nav>
+            <ul>
+                <li><a href="#top-stories">Berita Utama</a></li>
+                <li><a href="#categories">Kategori</a></li>
+                <li><a href="#latest">Terbaru</a></li>
+                <li><a href="#contact">Kontak</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <h1>Selamat Datang di VIRAL NEW</h1>
+        <p>Portal berita terbaru, viral, dan trending setiap hari!</p>
+    </section>
+
+    <!-- Top Stories -->
+    <section id="top-stories">
+        <h2>Berita Utama</h2>
+        <div class="articles">
+            <article>
+                <img src="https://via.placeholder.com/400x250" alt="Berita 1">
+                <h3>Judul Berita Viral 1</h3>
+                <p>Ringkasan singkat berita utama yang menarik perhatian pembaca.</p>
+                <a href="#">Baca Selengkapnya</a>
+            </article>
+            <article>
+                <img src="https://via.placeholder.com/400x250" alt="Berita 2">
+                <h3>Judul Berita Viral 2</h3>
+                <p>Ringkasan singkat berita utama kedua yang trending saat ini.</p>
+                <a href="#">Baca Selengkapnya</a>
+            </article>
+        </div>
+    </section>
+
+    <!-- Categories -->
+    <section id="categories">
+        <h2>Kategori Populer</h2>
+        <div class="category-list">
+            <div class="category">Politik</div>
+            <div class="category">Teknologi</div>
+            <div class="category">Olahraga</div>
+            <div class="category">Hiburan</div>
+            <div class="category">Lifestyle</div>
+        </div>
+    </section>
+
+    <!-- Latest News -->
+    <section id="latest">
+        <h2>Berita Terbaru</h2>
+        <div class="articles">
+            <article>
+                <img src="https://via.placeholder.com/300x180" alt="Berita 3">
+                <h4>Judul Berita Terbaru 1</h4>
+                <a href="#">Baca Selengkapnya</a>
+            </article>
+            <article>
+                <img src="https://via.placeholder.com/300x180" alt="Berita 4">
+                <h4>Judul Berita Terbaru 2</h4>
+                <a href="#">Baca Selengkapnya</a>
+            </article>
+            <article>
+                <img src="https://via.placeholder.com/300x180" alt="Berita 5">
+                <h4>Judul Berita Terbaru 3</h4>
+                <a href="#">Baca Selengkapnya</a>
+            </article>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact">
+        <h2>Kontak</h2>
+        <form>
+            <input type="text" placeholder="Nama" required>
+            <input type="email" placeholder="Email" required>
+            <textarea placeholder="Pesan" required></textarea>
+            <button type="submit">Kirim</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 VIRAL NEW. All rights reserved.</p>
+    </footer>
+
+    <script>
+        // Smooth Scroll
+        document.querySelectorAll('nav ul li a').forEach(link=>{
+            link.addEventListener('click', e=>{
+                e.preventDefault();
+                const target = document.querySelector(link.getAttribute('href'));
+                target.scrollIntoView({ behavior:'smooth' });
+            });
+        });
+
+        // Form Submission
+        document.querySelector('form').addEventListener('submit', e=>{
+            e.preventDefault();
+            alert('Pesan berhasil dikirim! Terima kasih.');
+        });
+    </script>
+</body>
+</html>
